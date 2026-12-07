@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Pengaturan Profil, Foto Akun &amp; Tema Warna">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e1a"/>
+      <stop offset="100%" stop-color="#17192e"/>
+    </linearGradient>
+    <linearGradient id="greenBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="purpleBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b2fd4"/>
+      <stop offset="100%" stop-color="#b844f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="260" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="640" height="32" rx="14" fill="#1e2238"/>
+  <rect x="0" y="18" width="640" height="14" fill="#1e2238"/>
+  <circle cx="18" cy="16" r="4.5" fill="#ef4444"/>
+  <circle cx="33" cy="16" r="4.5" fill="#f59e0b"/>
+  <circle cx="48" cy="16" r="4.5" fill="#22c55e"/>
+  <text x="70" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Pengaturan Profil, Foto Akun &amp; Tema Warna</text>
+  <text x="624" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">/user-profile</text>
+  
+        <rect x="24" y="48" width="164" height="194" rx="12" fill="#111424" stroke="#b844f7" stroke-opacity="0.5"/>
+        <circle cx="106" cy="96" r="28" fill="url(#greenBtn)" stroke="#ffffff" stroke-width="2"/>
+        <text x="106" y="104" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">A</text>
+        <text x="106" y="142" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fff">Admin Kebun</text>
+        <text x="106" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#d580ff">@admin</text>
+        <text x="38" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" fill="#94a3b8">✉ contoh@agrovia.com</text>
+        <text x="38" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" fill="#94a3b8">👤 Role: Admin</text>
+
+        <rect x="202" y="48" width="332" height="194" rx="12" fill="#111424" stroke="#334155"/>
+        <text x="218" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#86efac">Foto Profil (JPG/PNG/WEBP, maks 2 MB)</text>
+        <rect x="218" y="75" width="90" height="24" rx="6" fill="#e2e8f0"/>
+        <text x="263" y="91" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">Choose File</text>
+        <rect x="312" y="75" width="130" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="320" y="91" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#94a3b8">☐ Hapus foto saat ini</text>
+        <rect x="218" y="108" width="144" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="226" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#cbd5e1">Nama Lengkap *</text>
+        <rect x="372" y="108" width="144" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="380" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#cbd5e1">Username *</text>
+        <rect x="218" y="138" width="298" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="226" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#cbd5e1">Alamat Email (untuk login &amp; pesan)</text>
+        <rect x="218" y="168" width="298" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="226" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#fde68a">Ubah Kata Sandi (Opsional, min 6 karakter)</text>
+        <rect x="372" y="202" width="144" height="28" rx="14" fill="url(#greenBtn)"/>
+        <text x="444" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff">Simpan Perubahan</text>
+
+        <rect x="546" y="150" width="74" height="92" rx="12" fill="#111424" stroke="#b844f7" stroke-opacity="0.5"/>
+        <circle cx="583" cy="184" r="16" fill="#1e2438" stroke="#22c55e" stroke-width="2"/>
+        <text x="583" y="189" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff">⚙</text>
+        <text x="583" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#d580ff">Tema</text>
+        <text x="583" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" fill="#94a3b8">Warna UI</text>  <g>
+    <circle cx="226" cy="86" r="11" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
+    <text x="226" y="90" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">2</text>
+  </g>  <g>
+    <circle cx="508" cy="120" r="11" fill="#b844f7" stroke="#ffffff" stroke-width="2"/>
+    <text x="508" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">3</text>
+  </g>  <g>
+    <circle cx="508" cy="180" r="11" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <text x="508" y="184" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">4</text>
+  </g>  <g>
+    <circle cx="604" cy="158" r="11" fill="#06b6d4" stroke="#ffffff" stroke-width="2"/>
+    <text x="604" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">5</text>
+  </g>
+</svg>

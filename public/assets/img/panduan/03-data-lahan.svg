@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Kelola Data Blok Lahan">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e1a"/>
+      <stop offset="100%" stop-color="#17192e"/>
+    </linearGradient>
+    <linearGradient id="greenBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="purpleBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b2fd4"/>
+      <stop offset="100%" stop-color="#b844f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="260" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="640" height="32" rx="14" fill="#1e2238"/>
+  <rect x="0" y="18" width="640" height="14" fill="#1e2238"/>
+  <circle cx="18" cy="16" r="4.5" fill="#ef4444"/>
+  <circle cx="33" cy="16" r="4.5" fill="#f59e0b"/>
+  <circle cx="48" cy="16" r="4.5" fill="#22c55e"/>
+  <text x="70" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Kelola Data Blok Lahan</text>
+  <text x="624" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Khusus Admin • /lahan</text>
+  
+        <rect x="24" y="46" width="190" height="30" rx="8" fill="#111424" stroke="#334155"/>
+        <text x="36" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Cari nama blok lahan...</text>
+        <rect x="442" y="45" width="174" height="32" rx="16" fill="url(#greenBtn)"/>
+        <text x="529" y="65" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">+ Tambah Blok Lahan</text>
+
+        <rect x="24" y="88" width="356" height="154" rx="12" fill="#111424" stroke="#334155"/>
+        <rect x="24" y="88" width="356" height="28" rx="10" fill="#1e2238"/>
+        <text x="38" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#d580ff">BLOK LAHAN</text>
+        <text x="175" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#d580ff">LUAS</text>
+        <text x="290" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#d580ff">AKSI</text>
+        <text x="38" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ffffff">Blok A1</text>
+        <text x="175" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#86efac">12.5 Ha</text>
+        <rect x="278" y="124" width="40" height="20" rx="5" fill="#1d4ed8"/>
+        <text x="298" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#fff">Edit</text>
+        <rect x="324" y="124" width="44" height="20" rx="5" fill="#b91c1c"/>
+        <text x="346" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#fff">Hapus</text>
+        <line x1="36" y1="154" x2="368" y2="154" stroke="#1e293b"/>
+        <text x="38" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ffffff">Blok B2</text>
+        <text x="175" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#86efac">8.0 Ha</text>
+        <rect x="278" y="164" width="40" height="20" rx="5" fill="#1d4ed8"/>
+        <text x="298" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#fff">Edit</text>
+        <rect x="324" y="164" width="44" height="20" rx="5" fill="#b91c1c"/>
+        <text x="346" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#fff">Hapus</text>
+
+        <rect x="396" y="88" width="220" height="154" rx="12" fill="#111424" stroke="#22c55e" stroke-opacity="0.45"/>
+        <text x="412" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">Form Lahan</text>
+        <text x="412" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#94a3b8">Nama / Kode Lahan *</text>
+        <rect x="412" y="133" width="188" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="420" y="149" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#cbd5e1">Contoh: Blok C1</text>
+        <text x="412" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#94a3b8">Luas Lahan (Ha) *</text>
+        <rect x="412" y="179" width="188" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="420" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#cbd5e1">10.5</text>
+        <rect x="412" y="211" width="188" height="22" rx="11" fill="url(#purpleBtn)"/>
+        <text x="506" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff">Simpan Lahan</text>  <g>
+    <circle cx="444" cy="58" r="11" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
+    <text x="444" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">2</text>
+  </g>  <g>
+    <circle cx="214" cy="58" r="11" fill="#b844f7" stroke="#ffffff" stroke-width="2"/>
+    <text x="214" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">3</text>
+  </g>  <g>
+    <circle cx="366" cy="122" r="11" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <text x="366" y="126" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">4</text>
+  </g>
+</svg>

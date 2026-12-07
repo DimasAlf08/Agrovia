@@ -59,6 +59,11 @@ Route::group(['middleware' => 'auth'], function () {
     Route::match(['get', 'post'], '/logout', [SessionsController::class, 'destroy'])->name('logout');
     Route::get('/user-profile', [InfoUserController::class, 'create'])->name('profil.edit');
     Route::post('/user-profile', [InfoUserController::class, 'store'])->name('profil.update');
+
+    // 5. Buku Panduan Pengguna
+    Route::get('/panduan', function () {
+        return view('panduan.index');
+    })->name('panduan.index');
 });
 
 

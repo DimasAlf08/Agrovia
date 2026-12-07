@@ -22,7 +22,7 @@
   <div class="sidebar-separator"></div>
 
   {{-- ── 2. MENU NAVIGASI (TERSUSUN LURUS KE BAWAH) ── --}}
-  <div class="sidebar-scrollable-body" id="sidenav-scrollbar">
+  <div class="sidebar-scrollable-body">
     <nav class="sidebar-vertical-nav">
 
       {{-- MENU DASHBOARD --}}
@@ -191,6 +191,30 @@
         @endif
       </a>
 
+      {{-- SECTION BANTUAN --}}
+      <div class="nav-section-title">
+        <span>BANTUAN</span>
+      </div>
+
+      {{-- MENU BUKU PANDUAN --}}
+      <a class="nav-button-block {{ request()->routeIs('panduan.*') ? 'active' : '' }}" href="{{ route('panduan.index') }}">
+        <div class="nav-icon-square icon-green">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            <line x1="9" y1="7" x2="16" y2="7"/>
+            <line x1="9" y1="11" x2="15" y2="11"/>
+          </svg>
+        </div>
+        <div class="nav-label-box">
+          <span class="nav-title">Buku Panduan</span>
+          <span class="nav-caption">Cara Pakai Sistem</span>
+        </div>
+        @if(request()->routeIs('panduan.*'))
+        <div class="nav-active-pill"></div>
+        @endif
+      </a>
+
     </nav>
   </div>
 
@@ -230,6 +254,7 @@
 #sidenav-main {
   width: 260px !important;
   max-width: 260px !important;
+  height: calc(100vh - 2rem) !important;
   background: rgba(13, 14, 26, 0.96) !important;
   backdrop-filter: blur(25px) !important;
   -webkit-backdrop-filter: blur(25px) !important;
@@ -238,6 +263,9 @@
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.75), 0 0 20px var(--neon-glow-soft) !important;
   display: flex !important;
   flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+  align-items: stretch !important;
   overflow: hidden !important;
   z-index: 1040 !important;
   padding: 0 !important;
@@ -250,6 +278,7 @@
   display: flex !important;
   align-items: center !important;
   width: 100% !important;
+  flex-shrink: 0 !important;
 }
 
 .brand-logo-container {
@@ -300,16 +329,30 @@
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--border-subtle), transparent);
   margin: 0.2rem 1rem 0.6rem;
+  flex-shrink: 0;
 }
 
 /* ── 2. SCROLLABLE BODY & VERTIKAL MENU ── */
 .sidebar-scrollable-body {
-  flex: 1 1 auto;
-  overflow-y: auto;
-  overflow-x: hidden;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
   padding: 0 0.85rem;
   display: block !important;
   width: 100% !important;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(184, 68, 247, 0.35) transparent;
+}
+.sidebar-scrollable-body::-webkit-scrollbar {
+  width: 5px;
+}
+.sidebar-scrollable-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sidebar-scrollable-body::-webkit-scrollbar-thumb {
+  background: rgba(184, 68, 247, 0.35);
+  border-radius: 999px;
 }
 
 .sidebar-vertical-nav {
@@ -461,6 +504,7 @@
   background: rgba(10, 11, 20, 0.8);
   border-top: 1px solid var(--border-subtle);
   width: 100% !important;
+  flex-shrink: 0 !important;
 }
 
 .sidebar-user-inner {

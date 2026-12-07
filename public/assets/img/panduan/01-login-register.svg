@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Halaman Login &amp; Register">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e1a"/>
+      <stop offset="100%" stop-color="#17192e"/>
+    </linearGradient>
+    <linearGradient id="greenBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="purpleBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b2fd4"/>
+      <stop offset="100%" stop-color="#b844f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="260" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="640" height="32" rx="14" fill="#1e2238"/>
+  <rect x="0" y="18" width="640" height="14" fill="#1e2238"/>
+  <circle cx="18" cy="16" r="4.5" fill="#ef4444"/>
+  <circle cx="33" cy="16" r="4.5" fill="#f59e0b"/>
+  <circle cx="48" cy="16" r="4.5" fill="#22c55e"/>
+  <text x="70" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Halaman Login &amp; Register</text>
+  <text x="624" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">/login • /register</text>
+  
+        <rect x="28" y="48" width="330" height="194" rx="12" fill="#111424" stroke="#22c55e" stroke-opacity="0.45"/>
+        <text x="46" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Masuk ke Agrovia</text>
+        <text x="46" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Username atau Email</text>
+        <rect x="46" y="98" width="294" height="28" rx="7" fill="#1e2438" stroke="#334155"/>
+        <text x="56" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#cbd5e1">admin / contoh@agrovia.com</text>
+        <text x="46" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Kata Sandi</text>
+        <rect x="46" y="148" width="294" height="28" rx="7" fill="#1e2438" stroke="#334155"/>
+        <text x="56" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#cbd5e1">••••••••••</text>
+        <rect x="46" y="186" width="12" height="12" rx="3" fill="#1e2438" stroke="#22c55e"/>
+        <text x="64" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">Ingat saya</text>
+        <text x="340" y="196" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#86efac">Lupa Kata Sandi?</text>
+        <rect x="46" y="206" width="294" height="26" rx="13" fill="url(#greenBtn)"/>
+        <text x="193" y="223" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">Masuk</text>
+
+        <rect x="380" y="48" width="232" height="90" rx="12" fill="#111424" stroke="#b844f7" stroke-opacity="0.45"/>
+        <text x="396" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#d580ff">Belum Punya Akun?</text>
+        <text x="396" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#cbd5e1">Klik Daftar (/register)</text>
+        <text x="396" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#94a3b8">Isi Nama, Username, Email, Sandi</text>
+        <rect x="396" y="117" width="142" height="16" rx="8" fill="#14532d"/>
+        <text x="467" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#86efac">Role otomatis: Pengawas</text>
+
+        <rect x="380" y="152" width="232" height="90" rx="12" fill="#111424" stroke="#f59e0b" stroke-opacity="0.45"/>
+        <text x="396" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#fde68a">Lupa Sandi &amp; Keluar</text>
+        <text x="396" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">• Reset sandi lewat email di /login</text>
+        <text x="396" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">• Keluar: klik tombol merah di pojok</text>
+        <text x="396" y="229" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">  kanan atas atau bawah sidebar</text>  <g>
+    <circle cx="340" cy="112" r="11" fill="#b844f7" stroke="#ffffff" stroke-width="2"/>
+    <text x="340" y="116" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">1</text>
+  </g>  <g>
+    <circle cx="54" cy="192" r="11" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
+    <text x="54" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">2</text>
+  </g>  <g>
+    <circle cx="604" cy="60" r="11" fill="#b844f7" stroke="#ffffff" stroke-width="2"/>
+    <text x="604" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">3</text>
+  </g>  <g>
+    <circle cx="604" cy="164" r="11" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <text x="604" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">4</text>
+  </g>
+</svg>

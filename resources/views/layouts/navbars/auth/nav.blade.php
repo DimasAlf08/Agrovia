@@ -45,6 +45,14 @@
                     $navUnreadPesan = 0;
                 }
             @endphp
+            <a href="{{ route('panduan.index') }}" class="navbar-mail-btn" title="Buku Panduan Penggunaan">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                </svg>
+            </a>
+
             <a href="{{ route('pesan.index') }}" class="navbar-mail-btn position-relative" title="Pesan Email (Admin & Pengawas)">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="2" y="4" width="20" height="16" rx="2"/>

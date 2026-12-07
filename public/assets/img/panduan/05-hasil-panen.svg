@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Pencatatan &amp; Pemantauan Hasil Panen">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e1a"/>
+      <stop offset="100%" stop-color="#17192e"/>
+    </linearGradient>
+    <linearGradient id="greenBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="purpleBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b2fd4"/>
+      <stop offset="100%" stop-color="#b844f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="260" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="640" height="32" rx="14" fill="#1e2238"/>
+  <rect x="0" y="18" width="640" height="14" fill="#1e2238"/>
+  <circle cx="18" cy="16" r="4.5" fill="#ef4444"/>
+  <circle cx="33" cy="16" r="4.5" fill="#f59e0b"/>
+  <circle cx="48" cy="16" r="4.5" fill="#22c55e"/>
+  <text x="70" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Pencatatan &amp; Pemantauan Hasil Panen</text>
+  <text x="624" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">/panen</text>
+  
+        <rect x="24" y="46" width="190" height="30" rx="8" fill="#111424" stroke="#334155"/>
+        <text x="36" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Cari data panen...</text>
+        <rect x="444" y="45" width="172" height="32" rx="16" fill="url(#greenBtn)"/>
+        <text x="530" y="65" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">+ Catat Panen Baru</text>
+
+        <rect x="24" y="88" width="340" height="154" rx="12" fill="#111424" stroke="#f59e0b" stroke-opacity="0.45"/>
+        <rect x="24" y="88" width="340" height="26" rx="10" fill="#1e2238"/>
+        <text x="36" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#fde68a">TANGGAL</text>
+        <text x="112" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#fde68a">BLOK</text>
+        <text x="180" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#fde68a">BERAT</text>
+        <text x="255" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#fde68a">AKSI</text>
+        <text x="36" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#fff">06 Des 2026</text>
+        <text x="112" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#86efac">Blok A1</text>
+        <text x="180" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#fde68a">850 kg</text>
+        <rect x="248" y="123" width="38" height="18" rx="4" fill="#1d4ed8"/>
+        <text x="267" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#fff">Edit</text>
+        <rect x="292" y="123" width="44" height="18" rx="4" fill="#b91c1c"/>
+        <text x="314" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#fff">Hapus</text>
+
+        <rect x="36" y="176" width="316" height="52" rx="8" fill="#1b192b" stroke="#b844f7" stroke-opacity="0.35"/>
+        <text x="48" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#d580ff">Hak Akses:</text>
+        <text x="48" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">Admin: Tambah, Edit, Hapus • Pengawas: Lihat tabel &amp; cari</text>
+
+        <rect x="380" y="88" width="236" height="154" rx="12" fill="#111424" stroke="#334155"/>
+        <text x="394" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Form Catat Panen</text>
+        <rect x="394" y="118" width="100" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="401" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#cbd5e1">Tanggal *</text>
+        <rect x="502" y="118" width="100" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="509" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#cbd5e1">Berat (kg) *</text>
+        <rect x="394" y="148" width="208" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="401" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#cbd5e1">Pilih Blok Lahan *</text>
+        <rect x="394" y="178" width="208" height="24" rx="6" fill="#1e2438" stroke="#334155"/>
+        <text x="401" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#94a3b8">Pilih Pekerja (opsional)</text>
+        <rect x="394" y="210" width="208" height="22" rx="11" fill="url(#greenBtn)"/>
+        <text x="498" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff">Simpan Panen</text>  <g>
+    <circle cx="214" cy="58" r="11" fill="#b844f7" stroke="#ffffff" stroke-width="2"/>
+    <text x="214" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">2</text>
+  </g>  <g>
+    <circle cx="444" cy="58" r="11" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
+    <text x="444" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">3</text>
+  </g>  <g>
+    <circle cx="340" cy="122" r="11" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <text x="340" y="126" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">4</text>
+  </g>
+</svg>
