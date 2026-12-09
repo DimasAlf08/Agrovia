@@ -1,0 +1,103 @@
+/* ============ AGROVIA APP POLISH (muat setelah custom-dark.css) ============ */
+/* Satu aksen hijau: remap seluruh variabel "neon purple" lama */
+:root {
+  --neon-purple: #22c55e;
+  --neon-purple-light: #4ade80;
+  --neon-purple-dark: #15803d;
+  --neon-glow: rgba(34, 197, 94, 0.28);
+  --neon-glow-soft: rgba(34, 197, 94, 0.10);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --bg-card: rgba(22, 24, 38, 0.82);
+}
+::selection { background: rgba(34, 197, 94, 0.35); color: #fff; }
+
+/* Background: aurora hijau halus, bukan glow ungu */
+.video-bg-overlay {
+  background:
+    radial-gradient(ellipse 60% 45% at 10% 0%, rgba(34, 197, 94, 0.14), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(20, 184, 166, 0.08), transparent 60%),
+    linear-gradient(180deg, rgba(10, 11, 20, 0.74), rgba(10, 11, 20, 0.9));
+}
+
+/* Kartu */
+.card {
+  border-radius: 14px !important;
+  border-color: var(--border-subtle) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px -16px rgba(0, 0, 0, 0.6) !important;
+}
+.card:hover { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 18px 40px -18px rgba(0, 0, 0, 0.7) !important; }
+.card-header h6::after { box-shadow: none; background: var(--neon-purple); width: 28px; height: 2px; }
+
+/* Tabel */
+body .agr-table-card {
+  border-color: var(--border-subtle) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 32px -16px rgba(0, 0, 0, 0.6);
+}
+.agr-table thead th {
+  font-size: 0.7rem !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600 !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+  background: rgba(255, 255, 255, 0.025) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+.agr-table tbody tr { transition: background-color 0.15s ease; }
+.agr-table tbody tr:hover td { background: rgba(34, 197, 94, 0.05) !important; }
+.agr-table tbody td { border-bottom: 1px solid rgba(255, 255, 255, 0.04) !important; }
+
+/* Tombol tambah (semua halaman) */
+body .btn-agrovia-add, body .btn-agr-primary {
+  background: linear-gradient(180deg, #22c55e, #16a34a) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 20px -10px rgba(34, 197, 94, 0.7) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
+}
+body .btn-agrovia-add:hover, body .btn-agr-primary:hover {
+  transform: translateY(-1px) !important;
+  filter: brightness(1.06);
+  box-shadow: 0 12px 24px -10px rgba(34, 197, 94, 0.8) !important;
+}
+
+/* Form */
+.form-control, .form-select {
+  border-radius: 10px !important;
+  background-color: rgba(255, 255, 255, 0.035) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--neon-purple) !important;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.14) !important;
+}
+a:focus-visible, button:focus-visible { outline: 2px solid var(--neon-purple); outline-offset: 2px; }
+
+/* Animasi masuk halaman + reveal saat scroll (dipicu ui-polish.js) */
+@keyframes agrIn { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
+.main-content-inner > * { animation: agrIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.dash-stats-grid > *:nth-child(1) { animation: agrIn 0.6s 0.04s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.dash-stats-grid > *:nth-child(2) { animation: agrIn 0.6s 0.10s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.dash-stats-grid > *:nth-child(3) { animation: agrIn 0.6s 0.16s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.dash-stats-grid > *:nth-child(4) { animation: agrIn 0.6s 0.22s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.js-reveal { opacity: 0; translate: 0 16px; transition: opacity 0.6s ease, translate 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+.js-reveal.is-in { opacity: 1; translate: 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .main-content-inner > *, .dash-stats-grid > * { animation: none !important; }
+  .js-reveal { opacity: 1; translate: none; transition: none; }
+}
+
+/* ============ PERFORMA ============ */
+/* backdrop-filter di atas video yang berputar = blur dihitung ulang tiap frame; matikan, ganti latar lebih pekat */
+.video-bg-overlay,
+.card, .glass-card, .stat-card, .quick-panel, .feature-card,
+.agr-table-card, .agr-guide-card, .navbar-main, #sidenav-main {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.card, .glass-card, .agr-table-card, .agr-guide-card { background-color: rgba(18, 20, 33, 0.94) !important; }
+.stat-card { background: #1e1e2d; }
+/* filter pada video = diproses tiap frame; gelapkan lewat overlay saja */
+.video-bg-media { filter: none !important; }

@@ -879,6 +879,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const zoomImg = document.getElementById('guideZoomImg');
   const zoomTitle = document.getElementById('guideZoomTitle');
   if (zoomModalEl && zoomImg && typeof bootstrap !== 'undefined') {
+    document.body.appendChild(zoomModalEl); // keluar dari stacking context .main-content-inner agar tidak tertutup backdrop
     const zoomModal = new bootstrap.Modal(zoomModalEl);
     document.querySelectorAll('.agr-tutorial-img').forEach(function(img) {
       img.addEventListener('click', function() {

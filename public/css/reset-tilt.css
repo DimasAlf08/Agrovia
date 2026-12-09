@@ -1,0 +1,36 @@
+/* 3D tilt kotak form Lupa/Reset Sandi */
+body, .container { perspective: 1000px; }
+
+.reset-card {
+  transform-style: preserve-3d;
+  transition: transform 0.1s ease-out, border-color 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+  /* backdrop-filter memaksa flat & mematikan preserve-3d, jadi dimatikan */
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.reset-card form,
+.reset-card .field-group,
+.reset-card .logo-wrapper { transform-style: preserve-3d; }
+
+/* pop-out pakai `translate` (bukan transform) agar tidak menimpa animasi logo/hover yang sudah ada */
+.reset-card .logo-wrapper { translate: 0 0 40px; }
+.reset-card .brand-title,
+.reset-card .brand-tagline,
+.reset-card .heading-title,
+.reset-card .heading-subtitle { translate: 0 0 30px; }
+.reset-card input,
+.reset-card .btn-submit { translate: 0 0 20px; }
+/* label harus lebih depan dari input, kalau tidak garis border menembus teks */
+.reset-card .field-label { translate: 0 0 24px; }
+.reset-card .logo-wrapper,
+.reset-card .brand-title,
+.reset-card .brand-tagline,
+.reset-card .heading-title,
+.reset-card .heading-subtitle,
+.reset-card input,
+.reset-card .btn-submit { transition: translate 0.1s ease-out; }
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .reset-card, .reset-card * { transform: none !important; translate: none !important; }
+}

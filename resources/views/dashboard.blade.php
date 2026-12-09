@@ -15,8 +15,8 @@
   <div class="dash-header mb-4">
     <div>
       <p class="dash-greeting">Selamat datang kembali,</p>
-      <h2 class="dash-title">{{ ucfirst(auth()->user()->nama) }} <span class="wave-emoji">👋</span></h2>
-      <p class="dash-subtitle">{{ now()->isoFormat('dddd, D MMMM Y') }} &nbsp;·&nbsp; Agrovia Farm Management</p>
+      <h2 class="dash-title">{{ ucfirst(auth()->user()->nama) }}</h2>
+      <p class="dash-subtitle">{{ \Carbon\Carbon::now()->locale('id')->translatedFormat('l, j F Y') }} &nbsp;·&nbsp; Agrovia Farm Management</p>
     </div>
     <div class="dash-header-actions">
       <div class="dash-time-badge">
@@ -42,10 +42,9 @@
   <div class="dash-stats-grid mb-4">
 
     {{-- Stat: Total Lahan --}}
-    <div class="stat-card stat-purple">
-      <div class="stat-card-glow glow-purple"></div>
+    <div class="stat-card">
       <div class="stat-icon-wrap">
-        <div class="stat-icon bg-purple">
+        <div class="stat-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 21s8-4.5 8-11.8A8 8 0 0 0 12 2a8 8 0 0 0-8 7.2c0 7.3 8 11.8 8 11.8z"/>
             <circle cx="12" cy="10" r="3"/>
@@ -58,7 +57,6 @@
           <h3 class="stat-value">{{ $totalLahan ?? 0 }}</h3>
           <span class="stat-unit">Blok Kebun</span>
         </div>
-        <div class="stat-bar"><div class="stat-bar-fill bg-purple" style="width: 75%"></div></div>
       </div>
       <div class="stat-trend up">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="me-1"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
@@ -67,10 +65,9 @@
     </div>
 
     {{-- Stat: Total Pekerja --}}
-    <div class="stat-card stat-cyan">
-      <div class="stat-card-glow glow-cyan"></div>
+    <div class="stat-card">
       <div class="stat-icon-wrap">
-        <div class="stat-icon bg-cyan">
+        <div class="stat-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
             <circle cx="9" cy="7" r="4"/>
@@ -85,7 +82,6 @@
           <h3 class="stat-value">{{ $totalPekerja ?? 0 }}</h3>
           <span class="stat-unit">Orang</span>
         </div>
-        <div class="stat-bar"><div class="stat-bar-fill bg-cyan" style="width: 60%"></div></div>
       </div>
       <div class="stat-trend up">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="me-1"><path d="M20 6L9 17l-5-5"/></svg>
@@ -94,10 +90,9 @@
     </div>
 
     {{-- Stat: Produksi Bulan Ini --}}
-    <div class="stat-card stat-gold">
-      <div class="stat-card-glow glow-gold"></div>
+    <div class="stat-card">
       <div class="stat-icon-wrap">
-        <div class="stat-icon bg-gold">
+        <div class="stat-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="9"/>
             <path d="M12 3a9 9 0 0 1 9 9M12 3a9 9 0 0 0-9 9"/>
@@ -111,7 +106,6 @@
           <h3 class="stat-value">{{ number_format($produksiBulan ?? 0, 0, ',', '.') }}</h3>
           <span class="stat-unit">Kg TBS</span>
         </div>
-        <div class="stat-bar"><div class="stat-bar-fill bg-gold" style="width: 85%"></div></div>
       </div>
       <div class="stat-trend up">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="me-1"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
@@ -120,10 +114,9 @@
     </div>
 
     {{-- Stat: Kegiatan Aktif --}}
-    <div class="stat-card stat-green">
-      <div class="stat-card-glow glow-green"></div>
+    <div class="stat-card">
       <div class="stat-icon-wrap">
-        <div class="stat-icon bg-green">
+        <div class="stat-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
             <line x1="16" y1="2" x2="16" y2="6"/>
@@ -139,7 +132,6 @@
           <h3 class="stat-value">{{ isset($kegiatanTerbaru) ? $kegiatanTerbaru->count() : 0 }}</h3>
           <span class="stat-unit">Aktivitas</span>
         </div>
-        <div class="stat-bar"><div class="stat-bar-fill bg-green" style="width: 50%"></div></div>
       </div>
       <div class="stat-trend up">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="me-1"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
@@ -402,9 +394,9 @@
               <span class="activity-time">{{ $k->tanggal ? $k->tanggal->diffForHumans() : '-' }}</span>
             </div>
             <p class="activity-meta">
-              <span>📍 {{ $k->lahan->nama_lahan ?? '-' }}</span>
+              <span>{{ $k->lahan->nama_lahan ?? '-' }}</span>
               @if($k->pekerja)
-              <span> · 👤 {{ $k->pekerja->nama }}</span>
+              <span> · {{ $k->pekerja->nama }}</span>
               @endif
             </p>
           </div>
@@ -470,26 +462,22 @@
   }
 }
 .dash-greeting {
-  font-size: 0.8rem;
-  color: rgba(255,255,255,0.45) !important;
-  margin-bottom: 0.1rem;
-}
-.dash-title {
-  font-size: 1.75rem;
-  font-weight: 700;
-  color: #fff !important;
-  line-height: 1.2;
+  font-size: 0.85rem;
+  color: var(--text-muted) !important;
   margin-bottom: 0.25rem;
 }
-.wave-emoji { font-style: normal; animation: wave 2s ease-in-out infinite; display:inline-block; }
-@keyframes wave {
-  0%,100% { transform: rotate(0deg); }
-  25% { transform: rotate(20deg); }
-  75% { transform: rotate(-10deg); }
+.dash-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-primary) !important;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.35rem;
 }
 .dash-subtitle {
-  font-size: 0.78rem;
-  color: rgba(255,255,255,0.4) !important;
+  font-size: 0.82rem;
+  color: var(--text-muted) !important;
+  margin-bottom: 0;
 }
 .dash-header-actions {
   display: flex;
@@ -501,38 +489,44 @@
   display: flex;
   align-items: center;
   background: rgba(255,255,255,0.06);
-  border: 1px solid var(--border-subtle);
-  border-radius: 50px;
-  padding: 0.4rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
   font-size: 0.82rem;
-  color: var(--neon-purple-light) !important;
-  font-weight: 600;
+  color: var(--text-muted) !important;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 .btn-dash-primary {
   display: inline-flex;
   align-items: center;
-  background: linear-gradient(135deg, #22c55e, #16a34a);
+  background: var(--accent-dark);
   color: #fff !important;
-  border: none;
-  border-radius: 50px;
-  padding: 0.5rem 1.25rem;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 0.55rem 1.1rem;
   font-size: 0.82rem;
   font-weight: 600;
-  box-shadow: 0 4px 16px rgba(34,197,94,0.35);
+  letter-spacing: 0.01em;
+  box-shadow: none;
   text-decoration: none;
-  transition: all 0.3s;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 .btn-dash-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(34,197,94,0.5);
+  background: var(--accent-dark-hover);
+  border-color: rgba(255,255,255,0.14);
   color: #fff !important;
+}
+.btn-dash-primary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* ── STAT CARDS GRID ────────────────── */
 .dash-stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
+  gap: 1.25rem;
 }
 @media (max-width: 1200px) { .dash-stats-grid { grid-template-columns: repeat(2,1fr); } }
 @media (max-width: 576px)  { 
@@ -541,9 +535,9 @@
     gap: 0.6rem !important;
   }
   .stat-card {
-    padding: 0.85rem !important;
-    border-radius: 16px !important;
-    gap: 0.4rem !important;
+    padding: 1rem !important;
+    border-radius: 10px !important;
+    gap: 0.75rem !important;
   }
   .stat-icon {
     width: 36px !important;
@@ -554,13 +548,14 @@
     font-size: 1.45rem !important;
   }
   .stat-label {
-    font-size: 0.65rem !important;
+    font-size: 0.72rem !important;
   }
   .stat-unit {
-    font-size: 0.65rem !important;
+    font-size: 0.7rem !important;
   }
   .stat-trend {
-    font-size: 0.65rem !important;
+    font-size: 0.7rem !important;
+    padding-top: 0.6rem !important;
   }
 }
 @media (max-width: 360px) {
@@ -569,46 +564,26 @@
 
 .stat-card {
   position: relative;
-  background: rgba(18,18,34,0.75);
-  backdrop-filter: blur(16px);
-  border-radius: 20px;
-  padding: 1.25rem;
-  border: 1px solid transparent;
-  overflow: hidden;
+  background: var(--surface-1);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
-  transition: transform 0.3s, box-shadow 0.3s;
+  gap: 1rem;
+  transition: border-color 0.2s ease;
   cursor: default;
 }
-.stat-card:hover { transform: translateY(-4px); }
-
-.stat-purple { border-color: var(--neon-purple) !important; }
-.stat-cyan   { border-color: rgba(34,211,238,0.3); }
-.stat-gold   { border-color: rgba(251,191,36,0.3); }
-.stat-green  { border-color: rgba(34,197,94,0.3); }
-
-.stat-card-glow {
-  position: absolute;
-  top: -40px; right: -40px;
-  width: 120px; height: 120px;
-  border-radius: 50%;
-  filter: blur(50px);
-  opacity: 0.35;
-  pointer-events: none;
-}
-.glow-purple { background: var(--neon-purple) !important; }
-.glow-cyan   { background: #22d3ee; }
-.glow-gold   { background: #fbbf24; }
-.glow-green  { background: #22c55e; }
+.stat-card:hover { border-color: var(--line-strong); }
 
 .stat-icon-wrap { display: flex; }
 .stat-icon {
-  width: 44px; height: 44px;
-  border-radius: 12px;
+  width: 40px; height: 40px;
+  border-radius: 10px;
   display: flex; align-items: center; justify-content: center;
-  font-size: 1.1rem;
-  color: #fff;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(34,197,94,0.18);
 }
 .bg-purple { background: linear-gradient(135deg, var(--neon-purple-dark), var(--neon-purple)) !important; box-shadow: 0 4px 14px var(--neon-glow) !important; }
 .bg-cyan   { background: linear-gradient(135deg, #0ea5e9, #22d3ee); box-shadow: 0 4px 14px rgba(34,211,238,0.4); }
@@ -617,50 +592,38 @@
 
 .stat-info { flex: 1; }
 .stat-label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: rgba(255,255,255,0.45) !important;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted) !important;
+  margin-bottom: 0.5rem;
 }
-.stat-value-row { display: flex; align-items: baseline; gap: 0.4rem; }
+.stat-value-row { display: flex; align-items: baseline; gap: 0.5rem; }
 .stat-value {
   font-size: 2rem;
-  font-weight: 800;
-  color: #fff !important;
-  line-height: 1;
+  font-weight: 700;
+  color: var(--text-primary) !important;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
 }
 .stat-unit {
-  font-size: 0.75rem;
-  color: rgba(255,255,255,0.45) !important;
-  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--text-muted) !important;
+  font-weight: 500;
 }
-.stat-bar {
-  height: 4px;
-  background: rgba(255,255,255,0.08);
-  border-radius: 10px;
-  margin-top: 0.5rem;
-  overflow: hidden;
-}
-.stat-bar-fill {
-  height: 100%;
-  border-radius: 10px;
-  animation: bar-grow 1.2s cubic-bezier(.17,.67,.3,1.5) forwards;
-  transform-origin: left;
-}
-@keyframes bar-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 .stat-trend {
-  font-size: 0.7rem;
-  font-weight: 600;
-  color: rgba(255,255,255,0.4) !important;
-  align-self: flex-start;
-  background: rgba(255,255,255,0.06);
-  border-radius: 50px;
-  padding: 0.2rem 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted) !important;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
 }
-.stat-trend.up { color: #4ade80 !important; background: rgba(34,197,94,0.12); }
+.stat-trend.up { color: var(--text-muted) !important; }
+.stat-trend svg { color: var(--accent); }
 
 /* ── MAIN GRID (Chart + Quick Access) ─ */
 .dash-main-grid {
@@ -927,17 +890,17 @@
 .activity-dot {
   width: 10px; height: 10px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #b844f7, #22d3ee);
+  background: linear-gradient(135deg, #22c55e, #4ade80);
   flex-shrink: 0;
   margin-top: 0.3rem;
-  box-shadow: 0 0 8px rgba(184,68,247,0.6);
+  box-shadow: 0 0 8px rgba(34,197,94,0.6);
 }
 .activity-line {
   position: absolute;
   left: 4px; top: 20px;
   width: 2px;
   height: calc(100% - 10px);
-  background: linear-gradient(to bottom, rgba(184,68,247,0.3), transparent);
+  background: linear-gradient(to bottom, rgba(34,197,94,0.3), transparent);
 }
 .activity-item:last-child .activity-line { display: none; }
 
@@ -992,7 +955,7 @@ setInterval(updateClock, 1000);
   const canvas = document.getElementById('particles-canvas');
   const ctx    = canvas.getContext('2d');
   let W, H, particles = [];
-  const COLORS = ['rgba(184,68,247,', 'rgba(34,211,238,', 'rgba(251,191,36,', 'rgba(34,197,94,'];
+  const COLORS = ['rgba(34,197,94,', 'rgba(74,222,128,'];
 
   function resize() {
     W = canvas.width  = window.innerWidth;
@@ -1023,17 +986,18 @@ setInterval(updateClock, 1000);
     if(this.y < 0 || this.y > H) this.vy *= -1;
   };
 
-  for(let i = 0; i < 90; i++) particles.push(new Particle());
+  for(let i = 0; i < 35; i++) particles.push(new Particle());
 
   function connect() {
     for(let i = 0; i < particles.length; i++) {
       for(let j = i+1; j < particles.length; j++) {
         const dx = particles[i].x - particles[j].x;
         const dy = particles[i].y - particles[j].y;
-        const d  = Math.sqrt(dx*dx + dy*dy);
-        if(d < 120) {
+        const dd = dx*dx + dy*dy;
+        if(dd < 14400) {
+          const d = Math.sqrt(dd);
           ctx.beginPath();
-          ctx.strokeStyle = 'rgba(184,68,247,' + (0.08 * (1 - d/120)) + ')';
+          ctx.strokeStyle = 'rgba(34,197,94,' + (0.08 * (1 - d/120)) + ')';
           ctx.lineWidth = 0.5;
           ctx.moveTo(particles[i].x, particles[i].y);
           ctx.lineTo(particles[j].x, particles[j].y);
@@ -1047,8 +1011,9 @@ setInterval(updateClock, 1000);
     ctx.clearRect(0, 0, W, H);
     particles.forEach(p => { p.update(); p.draw(); });
     connect();
-    requestAnimationFrame(animate);
+    if (!document.hidden) requestAnimationFrame(animate);
   }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) animate(); });
   animate();
 })();
 
@@ -1067,9 +1032,9 @@ document.addEventListener('DOMContentLoaded', function() {
   function getThemeColors() {
     const style = getComputedStyle(document.documentElement);
     return {
-      primary: style.getPropertyValue('--neon-purple').trim() || '#b844f7',
-      glow: style.getPropertyValue('--neon-glow').trim() || 'rgba(184,68,247,0.4)',
-      glowSoft: style.getPropertyValue('--neon-glow-soft').trim() || 'rgba(184,68,247,0.15)'
+      primary: style.getPropertyValue('--neon-purple').trim() || '#22c55e',
+      glow: style.getPropertyValue('--neon-glow').trim() || 'rgba(34,197,94,0.4)',
+      glowSoft: style.getPropertyValue('--neon-glow-soft').trim() || 'rgba(34,197,94,0.15)'
     };
   }
 

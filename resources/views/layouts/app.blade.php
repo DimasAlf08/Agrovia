@@ -48,6 +48,8 @@
 
   <!-- TAMBAHKAN BARIS INI UNTUK TEMA GELAP -->
   <link href="{{ asset('css/custom-dark.css') }}" rel="stylesheet" />
+  <link href="{{ asset('css/tilt3d.css') }}" rel="stylesheet" />
+  <link href="{{ asset('css/app-polish.css') }}" rel="stylesheet" />
 
   {{-- Inisialisasi Tema Dinamis Agrovia (Head execution, zero-flash) --}}
   <style id="agrovia-theme-override"></style>
@@ -971,6 +973,8 @@
       }, true);
     });
   </script>
+  <script src="{{ asset('js/tilt3d.js') }}" defer></script>
+  <script src="{{ asset('js/ui-polish.js') }}" defer></script>
 </body>
 
 </html>

@@ -577,7 +577,11 @@
             /* Terapkan animasi ke container utama */
             animation: fadeInUp 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
         }
+
     </style>
+    <link rel="stylesheet" href="{{ asset('css/tilt3d.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/auth-float.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/auth-polish.css') }}">
 </head>
 
 <body>
@@ -608,6 +612,12 @@
         <div class="left-side">
             <h1>Welcome <br><span>Agrovia.</span></h1>
             <p>Sistem Informasi Administrasi dan Operasional Perkebunan Kelapa Sawit. Kelola blok lahan, pekerja, dan hasil panen Anda dengan lebih efisien.</p>
+
+            <div class="floating-elements-container">
+                <div class="float-card card-1"><span class="fc-label">Total Panen</span><span class="fc-value">14.500 Kg</span></div>
+                <div class="float-card card-2"><span class="fc-label">Lahan Aktif</span><span class="fc-value">Blok A1</span></div>
+                <div class="float-card card-3"><span class="fc-label">Status Sistem</span><span class="fc-value is-ok">Optimal</span></div>
+            </div>
 
             <div class="feature-pills">
                 <div class="feature-pill">🌱 Manajemen Blok Lahan</div>
@@ -768,6 +778,8 @@
             }
         })();
     </script>
+    <script src="{{ asset('js/tilt3d.js') }}" defer></script>
+    <script src="{{ asset('js/auth-float.js') }}" defer></script>
 </body>
 
 </html>

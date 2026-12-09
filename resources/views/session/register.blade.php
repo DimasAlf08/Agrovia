@@ -494,6 +494,9 @@
         }
         
     </style>
+    <link rel="stylesheet" href="{{ asset('css/tilt3d.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/auth-float.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/auth-polish.css') }}">
 </head>
 
 <body>
@@ -516,6 +519,12 @@
         <div class="left-side">
             <h1>Join <br><span>Agrovia.</span></h1>
             <p>Bergabunglah dengan sistem informasi perkebunan kelapa sawit masa depan. Kelola blok lahan, hasil panen TBS, dan produktivitas pekerja Anda secara digital dan efisien.</p>
+
+            <div class="floating-elements-container">
+                <div class="float-card card-1"><span class="fc-label">Total Panen</span><span class="fc-value">14.500 Kg</span></div>
+                <div class="float-card card-2"><span class="fc-label">Lahan Aktif</span><span class="fc-value">Blok A1</span></div>
+                <div class="float-card card-3"><span class="fc-label">Status Sistem</span><span class="fc-value is-ok">Optimal</span></div>
+            </div>
 
             <div class="feature-pills">
                 <div class="feature-pill">🌱 Manajemen Blok Lahan</div>
@@ -643,6 +652,8 @@
             }
         })();
     </script>
+    <script src="{{ asset('js/tilt3d.js') }}" defer></script>
+    <script src="{{ asset('js/auth-float.js') }}" defer></script>
 </body>
 
 </html>

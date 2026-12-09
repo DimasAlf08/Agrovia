@@ -1,0 +1,14 @@
+/* Agrovia 3D tilt */
+.tilt-3d {
+}
+/* saat bergerak: ikuti kursor tanpa delay */
+.tilt-3d.is-tilting { transition: none !important; }
+/* saat lepas: kembali halus */
+.tilt-3d:not(.is-tilting) {
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.2s ease, box-shadow 0.3s ease !important;
+}
+/* layer parallax: translate terpisah dari transform animasi */
+.orb, .palm-tree-bg { will-change: translate; }
+@media (prefers-reduced-motion: reduce), (hover: none) {
+  .tilt-3d { transform: none !important; }
+}

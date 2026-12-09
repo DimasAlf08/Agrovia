@@ -18,6 +18,15 @@
     --text-primary:      #f8fafc;
     --text-muted:        #94a3b8;
     --border-subtle:     rgba(184, 68, 247, 0.22);
+
+    /* Clean corporate tokens (satu aksen: hijau Agrovia) */
+    --accent:            #22c55e;
+    --accent-soft:       rgba(34, 197, 94, 0.10);
+    --accent-dark:       #166534;
+    --accent-dark-hover: #15803d;
+    --surface-1:         #1e1e2d;
+    --line:              rgba(255, 255, 255, 0.06);
+    --line-strong:       rgba(255, 255, 255, 0.12);
 }
 
 /* ── 0. FIX UTAMA: SIDEBAR & MAIN-CONTENT LAYOUT NON-OVERLAP ─ */
@@ -201,13 +210,13 @@ strong, small, td, th, li,
 
 /* ── 3. SIDEBAR ─────────────────────────────────────────── */
 #sidenav-main {
-    background: var(--bg-sidebar) !important;
-    border-right: 1px solid var(--border-subtle) !important;
-    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.5) !important;
+    background: var(--surface-1) !important;
+    border: 1px solid var(--line) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
 }
 
 #sidenav-main .sidenav-header {
-    border-bottom: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--line);
     padding-bottom: 0.5rem;
 }
 
@@ -226,15 +235,15 @@ strong, small, td, th, li,
 }
 
 #sidenav-main .nav-link:hover {
-    background: var(--neon-glow-soft) !important;
-    color: var(--neon-purple-light) !important;
+    background: rgba(255,255,255,0.04) !important;
+    color: #fff !important;
 }
 
 #sidenav-main .nav-link.active {
-    background: linear-gradient(135deg, var(--neon-glow-soft), rgba(255,255,255,0.06)) !important;
+    background: var(--accent-soft) !important;
     color: #fff !important;
-    box-shadow: 0 0 12px var(--neon-glow-soft) !important;
-    border: 1px solid var(--border-subtle) !important;
+    box-shadow: none !important;
+    border: 1px solid rgba(34,197,94,0.16) !important;
 }
 
 /* Icon dalam nav */
@@ -244,13 +253,14 @@ strong, small, td, th, li,
 }
 
 #sidenav-main .nav-link.active .icon-shape {
-    background: linear-gradient(135deg, var(--neon-purple-dark), var(--neon-purple)) !important;
-    box-shadow: 0 0 10px var(--neon-glow) !important;
+    background: var(--accent-soft) !important;
+    color: var(--accent) !important;
+    box-shadow: none !important;
 }
 
 /* Section label */
 #sidenav-main h6.text-uppercase {
-    color: var(--neon-purple-light) !important;
+    color: rgba(255,255,255,0.38) !important;
     font-size: 0.65rem !important;
     letter-spacing: 0.08em !important;
     opacity: 0.8 !important;
@@ -258,15 +268,15 @@ strong, small, td, th, li,
 
 /* HR separator */
 #sidenav-main hr {
-    border-color: var(--border-subtle) !important;
+    border-color: var(--line) !important;
     opacity: 0.5 !important;
 }
 
 /* Footer sidebar (info user) */
 #sidenav-main .sidenav-footer .card {
-    background: linear-gradient(135deg, var(--neon-glow-soft), rgba(255,255,255,0.04)) !important;
-    border: 1px solid var(--border-subtle) !important;
-    box-shadow: 0 0 20px var(--neon-glow-soft) !important;
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid var(--line) !important;
+    box-shadow: none !important;
 }
 
 /* ── 4. CARDS (GLASSMORPHISM + NEON BORDER) ─────────────── */

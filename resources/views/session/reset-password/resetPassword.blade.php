@@ -411,6 +411,9 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="{{ asset('css/auth-float.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/reset-tilt.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/auth-polish.css') }}">
 </head>
 <body>
 
@@ -428,6 +431,12 @@
         <div class="left-side">
             <h1>Update <br><span>Sandi.</span></h1>
             <p>Buat kata sandi baru yang kuat untuk mengamankan akun dan data perkebunan Agrovia Anda.</p>
+
+            <div class="floating-elements-container">
+                <div class="float-card card-1"><span class="fc-label">Total Panen</span><span class="fc-value">14.500 Kg</span></div>
+                <div class="float-card card-2"><span class="fc-label">Lahan Aktif</span><span class="fc-value">Blok A1</span></div>
+                <div class="float-card card-3"><span class="fc-label">Status Sistem</span><span class="fc-value is-ok">Optimal</span></div>
+            </div>
         </div>
 
         <div class="right-side">
@@ -541,5 +550,7 @@
             }
         })();
     </script>
+    <script src="{{ asset('js/auth-float.js') }}" defer></script>
+    <script src="{{ asset('js/reset-tilt.js') }}" defer></script>
 </body>
 </html>

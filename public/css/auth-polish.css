@@ -1,0 +1,92 @@
+/* ============ AGROVIA AUTH POLISH (login, register, reset) ============ */
+:root {
+  --card-bg: rgba(16, 19, 27, 0.72);
+  --card-border: rgba(255, 255, 255, 0.09);
+  --card-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  --input-bg: rgba(255, 255, 255, 0.035);
+  --input-border: rgba(255, 255, 255, 0.11);
+}
+
+/* tekstur grid halus di latar */
+body::before {
+  content: "";
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 45%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 45%, #000 20%, transparent 75%);
+}
+body.light-theme::before {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+}
+.orb-purple { background: rgba(20, 184, 166, 0.14); }
+
+/* kartu form: garis cahaya tipis di atas */
+.login-card, .register-box, .reset-card { position: relative; border-radius: 22px; }
+.login-card::before, .register-box::before, .reset-card::before {
+  content: "";
+  position: absolute; top: 0; left: 12%; right: 12%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(74, 222, 128, 0.85), transparent);
+  pointer-events: none;
+}
+
+/* judul branding: gradien hijau, bukan glow neon */
+.left-side h1 { letter-spacing: -0.035em; }
+.left-side h1 span {
+  background: linear-gradient(95deg, #86efac 0%, #22c55e 45%, #2dd4bf 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+  text-shadow: none;
+}
+body.light-theme .left-side h1 span { background-image: linear-gradient(95deg, #15803d, #16a34a 50%, #0d9488); }
+.feature-pill {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-main);
+  font-weight: 500;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+.feature-pill:hover { transform: translateY(-2px); border-color: rgba(34, 197, 94, 0.5); background: rgba(34, 197, 94, 0.08); }
+body.light-theme .feature-pill { background: #fff; border-color: rgba(22, 163, 74, 0.2); }
+
+/* input */
+.field-input { border-radius: 12px; transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease; }
+.field-input:focus { box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.14); }
+
+/* tombol utama: solid + kilau saat hover */
+.btn-submit {
+  position: relative; overflow: hidden;
+  background: linear-gradient(180deg, #22c55e, #16a34a);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 24px -12px rgba(34, 197, 94, 0.75);
+}
+.btn-submit:hover {
+  background: linear-gradient(180deg, #2bd36b, #16a34a);
+  box-shadow: 0 16px 28px -12px rgba(34, 197, 94, 0.85);
+}
+.btn-submit::after {
+  content: "";
+  position: absolute; top: 0; bottom: 0; left: -60%; width: 40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+.btn-submit:hover::after { left: 130%; }
+
+/* animasi masuk berurutan (translate, agar tidak menimpa tilt via transform) */
+@keyframes authIn { from { opacity: 0; translate: 0 22px; } to { opacity: 1; translate: 0 0; } }
+.left-side h1, .left-side p, .feature-pills, .floating-elements-container,
+.login-card, .register-box, .reset-card { animation: authIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.left-side h1 { animation-delay: 0.05s; }
+.left-side p { animation-delay: 0.15s; }
+.floating-elements-container { animation-delay: 0.25s; }
+.feature-pills { animation-delay: 0.3s; }
+.login-card, .register-box, .reset-card { animation-delay: 0.2s; }
+@media (prefers-reduced-motion: reduce) {
+  .left-side *, .login-card, .register-box, .reset-card { animation: none !important; }
+  .btn-submit::after { display: none; }
+}
